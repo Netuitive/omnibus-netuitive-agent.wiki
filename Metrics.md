@@ -1,14 +1,14 @@
 # Default Metrics
-* cpu.cpu<#>.guest
-* cpu.cpu<#>.guest_nice
-* cpu.cpu<#>.idle
-* cpu.cpu<#>.iowait
-* cpu.cpu<#>.irq
-* cpu.cpu<#>.nice
-* cpu.cpu<#>.softirq
-* cpu.cpu<#>.steal
-* cpu.cpu<#>.system
-* cpu.cpu<#>.user
+* cpu.cpu.**number**.guest
+* cpu.cpu.**number**.guest_nice
+* cpu.cpu.**number**.idle
+* cpu.cpu.**number**.iowait
+* cpu.cpu.**number**.irq
+* cpu.cpu.**number**.nice
+* cpu.cpu.**number**.softirq
+* cpu.cpu.**number**.steal
+* cpu.cpu.**number**.system
+* cpu.cpu.**number**.user
 * cpu.total.guest
 * cpu.total.guest_nice
 * cpu.total.idle
@@ -19,41 +19,41 @@
 * cpu.total.steal
 * cpu.total.system
 * cpu.total.user
-* diskspace.<file system>.byte_avail
-* diskspace.<file system>.byte_free
-* diskspace.<file system>.byte_percentfree
-* diskspace.<file system>.byte_used
-* diskspace.<file system>.inodes_avail
-* diskspace.<file system>.inodes_free
-* diskspace.<file system>.inodes_percentfree
-* diskspace.<file system>.inodes_used
-* iostat.<disk device>.average_queue_length
-* iostat.<disk device>.average_request_size_byte
-* iostat.<disk device>.await
-* iostat.<disk device>.concurrent_io
-* iostat.<disk device>.io
-* iostat.<disk device>.io_in_progress
-* iostat.<disk device>.io_milliseconds
-* iostat.<disk device>.io_milliseconds_weighted
-* iostat.<disk device>.iops
-* iostat.<disk device>.read_await
-* iostat.<disk device>.read_byte_per_second
-* iostat.<disk device>.read_requests_merged_per_second
-* iostat.<disk device>.reads
-* iostat.<disk device>.reads_byte
-* iostat.<disk device>.reads_merged
-* iostat.<disk device>.reads_milliseconds
-* iostat.<disk device>.reads_per_second
-* iostat.<disk device>.service_time
-* iostat.<disk device>.util_percentage
-* iostat.<disk device>.write_await
-* iostat.<disk device>.write_byte_per_second
-* iostat.<disk device>.write_requests_merged_per_second
-* iostat.<disk device>.writes
-* iostat.<disk device>.writes_byte
-* iostat.<disk device>.writes_merged
-* iostat.<disk device>.writes_milliseconds
-* iostat.<disk device>.writes_per_second
+* diskspace.**file_system**.byte_avail
+* diskspace.**file_system**.byte_free
+* diskspace.**file_system**.byte_percentfree
+* diskspace.**file_system**.byte_used
+* diskspace.**file_system**.inodes_avail
+* diskspace.**file_system**.inodes_free
+* diskspace.**file_system**.inodes_percentfree
+* diskspace.**file_system**.inodes_used
+* iostat.**disk_device**.average_queue_length
+* iostat.**disk_device**.average_request_size_byte
+* iostat.**disk_device**.await
+* iostat.**disk_device**.concurrent_io
+* iostat.**disk_device**.io
+* iostat.**disk_device**.io_in_progress
+* iostat.**disk_device**.io_milliseconds
+* iostat.**disk_device**.io_milliseconds_weighted
+* iostat.**disk_device**.iops
+* iostat.**disk_device**.read_await
+* iostat.**disk_device**.read_byte_per_second
+* iostat.**disk_device**.read_requests_merged_per_second
+* iostat.**disk_device**.reads
+* iostat.**disk_device**.reads_byte
+* iostat.**disk_device**.reads_merged
+* iostat.**disk_device**.reads_milliseconds
+* iostat.**disk_device**.reads_per_second
+* iostat.**disk_device**.service_time
+* iostat.**disk_device**.util_percentage
+* iostat.**disk_device**.write_await
+* iostat.**disk_device**.write_byte_per_second
+* iostat.**disk_device**.write_requests_merged_per_second
+* iostat.**disk_device**.writes
+* iostat.**disk_device**.writes_byte
+* iostat.**disk_device**.writes_merged
+* iostat.**disk_device**.writes_milliseconds
+* iostat.**disk_device**.writes_per_second
 * loadavg.01
 * loadavg.05
 * loadavg.15
@@ -75,41 +75,42 @@
 * memory.VmallocChunk
 * memory.VmallocTotal
 * memory.VmallocUsed
-* network.eth<#>.rx_bit
-* network.eth<#>.rx_byte
-* network.eth<#>.rx_compressed
-* network.eth<#>.rx_drop
-* network.eth<#>.rx_errors
-* network.eth<#>.rx_fifo
-* network.eth<#>.rx_frame
-* network.eth<#>.rx_multicast
-* network.eth<#>.rx_packets
-* network.eth<#>.tx_bit
-* network.eth<#>.tx_byte
-* network.eth<#>.tx_compressed
-* network.eth<#>.tx_drop
-* network.eth<#>.tx_errors
-* network.eth<#>.tx_fifo
-* network.eth<#>.tx_frame
-* network.eth<#>.tx_multicast
-* network.eth<#>.tx_packets
+* network.eth**number**.rx_bit
+* network.eth**number**.rx_byte
+* network.eth**number**.rx_compressed
+* network.eth**number**.rx_drop
+* network.eth**number**.rx_errors
+* network.eth**number**.rx_fifo
+* network.eth**number**.rx_frame
+* network.eth**number**.rx_multicast
+* network.eth**number**.rx_packets
+* network.eth**number**.tx_bit
+* network.eth**number**.tx_byte
+* network.eth**number**.tx_compressed
+* network.eth**number**.tx_drop
+* network.eth**number**.tx_errors
+* network.eth**number**.tx_fifo
+* network.eth**number**.tx_frame
+* network.eth**number**.tx_multicast
+* network.eth**number**.tx_packets
 * vmstat.pgpgin
 * vmstat.pgpgout
 * vmstat.pswpin
 * vmstat.pswpout
 
 
-# PostgreSQL Metrics
-* postgres.database.<database name>.blks_hit
-* postgres.database.<database name>.blks_read
-* postgres.database.<database name>.connections
-* postgres.database.<database name>.numbackends
-* postgres.database.<database name>.size
-* postgres.database.<database name>.tup_deleted
-* postgres.database.<database name>.tup_fetched
-* postgres.database.<database name>.tup_inserted
-* postgres.database.<database name>.tup_returned
-* postgres.database.<database name>.tup_updated
-* postgres.database.<database name>.xact_commit
-* postgres.database.<database name>.xact_rollback
+# Default PostgreSQL Metrics
+* postgres.database.**database_name**.blks_hit
+* postgres.database.**database_name**.blks_read
+* postgres.database.**database_name**.connections
+* postgres.database.**database_name**.numbackends
+* postgres.database.**database_name**.size
+* postgres.database.**database_name**.tup_deleted
+* postgres.database.**database_name**.tup_fetched
+* postgres.database.**database_name**.tup_inserted
+* postgres.database.**database_name**.tup_returned
+* postgres.database.**database_name**.tup_updated
+* postgres.database.**database_name**.xact_commit
+* postgres.database.**database_name**.xact_rollback
 * postgres.database.postgres.connections
+
