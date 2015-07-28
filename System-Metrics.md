@@ -1,4 +1,4 @@
-# Default Metrics
+# Default System Metrics
 * cpu.cpu.**number**.guest
 * cpu.cpu.**number**.guest_nice
 * cpu.cpu.**number**.idle
