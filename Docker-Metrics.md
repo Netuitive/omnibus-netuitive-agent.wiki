@@ -1,67 +1,63 @@
 # Default Docker Container Metrics
-
-containers.counts.all_containers
-containers.counts.dangling_images
-containers.counts.images
-containers.counts.running
-containers.counts.stopped
-containers.counts.stopped
-containers.**container**.blkio.io_merged_recursive
-containers.**container**.blkio.io_queue_recursive
-containers.**container**.blkio.io_service_bytes_recursive
-containers.**container**.blkio.io_service_time_recursive
-containers.**container**.blkio.io_serviced_recursive
-containers.**container**.blkio.io_time_recursive
-containers.**container**.blkio.io_wait_time_recursive
-containers.**container**.blkio.sectors_recursive
-containers.**container**.cpu.cpu_usage.percpu_usage0
-containers.**container**.cpu.cpu_usage.total_usage
-containers.**container**.cpu.cpu_usage.usage_in_kernelmode
-containers.**container**.cpu.cpu_usage.usage_in_usermode
-containers.**container**.cpu.system_cpu_usage
-containers.**container**.cpu.throttling_data.periods
-containers.**container**.cpu.throttling_data.throttled_periods
-containers.**container**.cpu.throttling_data.throttled_time
-containers.**container**.memory.failcnt
-containers.**container**.memory.limit
-containers.**container**.memory.max_usage
-containers.**container**.memory.usage
-containers.**container**.memory.stat.cache
-containers.**container**.memory.stat.rss
-containers.**container**.memory.stat.mapped_file
-containers.**container**.memory.stat.pgpgin
-containers.**container**.memory.stat.pgpgout
-containers.**container**.memory.stat.swap
-containers.**container**.memory.stat.pgfault
-containers.**container**.memory.stat.pgmajfault
-containers.**container**.memory.stat.inactive_anon
-containers.**container**.memory.stat.active_anon
-containers.**container**.memory.stat.inactive_file
-containers.**container**.memory.stat.active_file
-containers.**container**.memory.stat.unevictable
-containers.**container**.memory.stat.hierarchical_memory_limit
-containers.**container**.memory.stat.hierarchical_memsw_limit
-containers.**container**.memory.stat.total_cache
-containers.**container**.memory.stat.total_rss
-containers.**container**.memory.stat.total_mapped_file
-containers.**container**.memory.stat.total_pgpgin
-containers.**container**.memory.stat.total_pgpgout
-containers.**container**.memory.stat.total_swap
-containers.**container**.memory.stat.total_pgfault
-containers.**container**.memory.stat.total_pgmajfault
-containers.**container**.memory.stat.total_inactive_anon
-containers.**container**.memory.stat.total_active_anon
-containers.**container**.memory.stat.total_inactive_file
-containers.**container**.memory.stat.total_active_file
-containers.**container**.memory.stat.total_unevictable
-containers.**container**.network.rx_bytes
-containers.**container**.network.rx_dropped
-containers.**container**.network.rx_errors
-containers.**container**.network.rx_packets
-containers.**container**.network.rx_bytes
-containers.**container**.network.rx_dropped
-containers.**container**.network.rx_errors
-containers.**container**.network.rx_packets
-
-
-
+* containers.counts.all_containers
+* containers.counts.dangling_images
+* containers.counts.images
+* containers.counts.running
+* containers.counts.stopped
+* containers.counts.stopped
+* containers.**container**.blkio.io_merged_recursive
+* containers.**container**.blkio.io_queue_recursive
+* containers.**container**.blkio.io_service_bytes_recursive
+* containers.**container**.blkio.io_service_time_recursive
+* containers.**container**.blkio.io_serviced_recursive
+* containers.**container**.blkio.io_time_recursive
+* containers.**container**.blkio.io_wait_time_recursive
+* containers.**container**.blkio.sectors_recursive
+* containers.**container**.cpu.cpu_usage.percpu_usage0
+* containers.**container**.cpu.cpu_usage.total_usage
+* containers.**container**.cpu.cpu_usage.usage_in_kernelmode
+* containers.**container**.cpu.cpu_usage.usage_in_usermode
+* containers.**container**.cpu.system_cpu_usage
+* containers.**container**.cpu.throttling_data.periods
+* containers.**container**.cpu.throttling_data.throttled_periods
+* containers.**container**.cpu.throttling_data.throttled_time
+* containers.**container**.memory.failcnt
+* containers.**container**.memory.limit
+* containers.**container**.memory.max_usage
+* containers.**container**.memory.usage
+* containers.**container**.memory.stat.cache
+* containers.**container**.memory.stat.rss
+* containers.**container**.memory.stat.mapped_file
+* containers.**container**.memory.stat.pgpgin
+* containers.**container**.memory.stat.pgpgout
+* containers.**container**.memory.stat.swap
+* containers.**container**.memory.stat.pgfault
+* containers.**container**.memory.stat.pgmajfault
+* containers.**container**.memory.stat.inactive_anon
+* containers.**container**.memory.stat.active_anon
+* containers.**container**.memory.stat.inactive_file
+* containers.**container**.memory.stat.active_file
+* containers.**container**.memory.stat.unevictable
+* containers.**container**.memory.stat.hierarchical_memory_limit
+* containers.**container**.memory.stat.hierarchical_memsw_limit
+* containers.**container**.memory.stat.total_cache
+* containers.**container**.memory.stat.total_rss
+* containers.**container**.memory.stat.total_mapped_file
+* containers.**container**.memory.stat.total_pgpgin
+* containers.**container**.memory.stat.total_pgpgout
+* containers.**container**.memory.stat.total_swap
+* containers.**container**.memory.stat.total_pgfault
+* containers.**container**.memory.stat.total_pgmajfault
+* containers.**container**.memory.stat.total_inactive_anon
+* containers.**container**.memory.stat.total_active_anon
+* containers.**container**.memory.stat.total_inactive_file
+* containers.**container**.memory.stat.total_active_file
+* containers.**container**.memory.stat.total_unevictable
+* containers.**container**.network.rx_bytes
+* containers.**container**.network.rx_dropped
+* containers.**container**.network.rx_errors
+* containers.**container**.network.rx_packets
+* containers.**container**.network.rx_bytes
+* containers.**container**.network.rx_dropped
+* containers.**container**.network.rx_errors
+* containers.**container**.network.rx_packets
