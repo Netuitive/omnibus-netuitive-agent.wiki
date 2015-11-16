@@ -7,6 +7,7 @@ Add the following lines to your Netuitive-agent configuration file which is loca
     password = monitor
     replace_dot = '_'
     cluster = True
+    metrics_blacklist = ".*-test__[abc]-.*”
 
 Notes regarding the lines above: 
 
@@ -21,6 +22,12 @@ Notes regarding the lines above:
 * This option collects additional metrics if your queues are in cluster:
 
     cluster = True
+
+* This option exclude metrics (matching the regex) that may not be valuable enough to collect:
+
+    metrics_blacklist = ".*-test[abc]-.*”
+
+
 
 You can review and use additional options available for the RabbitMQ plugin at this page:
 https://github.com/python-diamond/Diamond/wiki/collectors-RabbitMQCollector
