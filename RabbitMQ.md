@@ -1,4 +1,4 @@
-Add the following lines to your Netuitive-agent configuration file which is located in the following directory after it’s installed: 
+Add the following lines the Collectors section of the Netuitive-agent configuration file (/opt/netuitive-agent/conf/netuitive-agent.conf): 
 
     [[RabbitMQCollector]]
     enabled = True
